@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.226.2"
+  version: "0.226.3"
 
 package:
   name: baml-py
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://github.com/BoundaryML/baml/archive/refs/tags/${{ version }}.zip
-    sha256: a00996108ee98ca8900af321b077aa59db2f9f5da7b2f07371bf7b6be25487b1
+    sha256: d7ee232bd37ef172e852033977b8e6498e40ed3dfca2133ee3e862021936ff64
 
 build:
   number: 0
